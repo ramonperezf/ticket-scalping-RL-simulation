@@ -1,0 +1,45 @@
+tier_capacities:
+  floor: 200
+  lower_bowl: 750
+  upper_bowl: 350
+
+face_prices:
+  floor: 300
+  lower_bowl: 120
+  upper_bowl: 50
+
+resale_markup: 0.5
+
+price_sensitivity: 0.003
+
+fan_arrivals:
+  opening_rate: 180
+  falloff_rate: 0.08
+
+episode:
+  num_ticks: 60
+
+mechanism:
+  window_length: 15
+  admit_per_tick: 60
+  release_schedule:
+    - [0, 0.33]
+    - [20, 0.66]
+    - [40, 1.0]
+  max_units_per_identity_initial: 2
+
+identity_cost:
+  base_first_identity_cost: 100
+  base_marginal_identity_cost: 10
+
+defender:
+  capture_threshold: 0.35
+  false_positive_threshold: 0.05
+  verification_step: 0.15
+  verification_ceiling: 0.95
+  cap_floor: 1
+  oscillation_window: 4
+
+adversary:
+  identity_pool_size: 1500
+  max_new_activations_per_tick: 500

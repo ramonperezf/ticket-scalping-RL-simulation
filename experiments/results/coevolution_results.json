@@ -1,0 +1,866 @@
+{
+  "40_percent_scale__adaptive__seed0": [
+    {
+      "scalper_capture_rate": 0.38837014925373137,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.15,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.2394268656716418,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.3,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.2688,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3845014925373134,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3968955223880597,
+      "false_positive_rate": 0.08213751210493882,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.2804059701492537,
+      "false_positive_rate": 0.0,
+      "action_taken": "escalated_to_cap_after_oscillation",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.2883582089552239,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.3951761194029851,
+      "false_positive_rate": 0.08252956836730241,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.38328358208955227,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.3975402985074627,
+      "false_positive_rate": 0.08269364968597348,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    }
+  ],
+  "40_percent_scale__adaptive__seed1": [
+    {
+      "scalper_capture_rate": 0.37848358208955224,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.15,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38543283582089555,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.3,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3792716417910448,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38256716417910447,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3231044776119403,
+      "false_positive_rate": 0.07786112207746633,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3403701492537313,
+      "false_positive_rate": 0.0,
+      "action_taken": "escalated_to_cap_after_oscillation",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.31336119402985074,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.3567044776119403,
+      "false_positive_rate": 0.08171751214601479,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.3771223880597015,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.3953910447761194,
+      "false_positive_rate": 0.07884878134778968,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    }
+  ],
+  "40_percent_scale__adaptive__seed2": [
+    {
+      "scalper_capture_rate": 0.08503880597014925,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.15,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3870089552238806,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.3,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3817074626865672,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3842865671641791,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3951761194029851,
+      "false_positive_rate": 0.08320091807909605,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3850029850746269,
+      "false_positive_rate": 0.0,
+      "action_taken": "escalated_to_cap_after_oscillation",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.38657910447761196,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.29079402985074626,
+      "false_positive_rate": 0.08119620586685403,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.38686567164179103,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.3097791044776119,
+      "false_positive_rate": 0.07991973127426602,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    }
+  ],
+  "40_percent_scale__static__seed0": [
+    {
+      "scalper_capture_rate": 0.3842865671641791,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3675223880597015,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38242388059701493,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.390089552238806,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3878686567164179,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.2210865671641791,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.34237611940298507,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.37905671641791044,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38758208955223883,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38980298507462685,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    }
+  ],
+  "40_percent_scale__static__seed1": [
+    {
+      "scalper_capture_rate": 0.3862208955223881,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.364155223880597,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3863641791044776,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3093492537313433,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.26650746268656716,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3807044776119403,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3908059701492537,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38328358208955227,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38772537313432837,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3890149253731343,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    }
+  ],
+  "40_percent_scale__static__seed2": [
+    {
+      "scalper_capture_rate": 0.38894328358208957,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38772537313432837,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.2177910447761194,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.12343880597014925,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.20117014925373133,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3878686567164179,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.38987462686567165,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.3845731343283582,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.34696119402985076,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.23484179104477612,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    }
+  ],
+  "90_percent_scale__adaptive__seed0": [
+    {
+      "scalper_capture_rate": 0.31228656716417913,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.15,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.09392238805970149,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.3,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.06977910447761194,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.07028059701492537,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.07307462686567164,
+      "false_positive_rate": 0.08028014882906544,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.09098507462686567,
+      "false_positive_rate": 0.0,
+      "action_taken": "escalated_to_cap_after_oscillation",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.09578507462686567,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.10946865671641791,
+      "false_positive_rate": 0.07730802415875755,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.06247164179104477,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.06827462686567164,
+      "false_positive_rate": 0.07909678546471,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    }
+  ],
+  "90_percent_scale__adaptive__seed1": [
+    {
+      "scalper_capture_rate": 0.40398805970149254,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.15,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.1250865671641791,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.3,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.12917014925373135,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.1263044776119403,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.1349731343283582,
+      "false_positive_rate": 0.08006002294995145,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.12100298507462687,
+      "false_positive_rate": 0.0,
+      "action_taken": "escalated_to_cap_after_oscillation",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.12429850746268657,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.14865671641791045,
+      "false_positive_rate": 0.07871269645064453,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.12429850746268657,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.14442985074626866,
+      "false_positive_rate": 0.07668524647273994,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    }
+  ],
+  "90_percent_scale__adaptive__seed2": [
+    {
+      "scalper_capture_rate": 0.09471044776119403,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.15,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.15668059701492537,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.3,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.15546268656716417,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.1559641791044776,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.16842985074626865,
+      "false_positive_rate": 0.07687894434882386,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.15431641791044776,
+      "false_positive_rate": 0.0,
+      "action_taken": "escalated_to_cap_after_oscillation",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.15754029850746268,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.09793432835820895,
+      "false_positive_rate": 0.08181858387510504,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.14894328358208955,
+      "false_positive_rate": 0.0,
+      "action_taken": "raised_verification",
+      "verification_strength": 0.6,
+      "max_units_per_identity": 1
+    },
+    {
+      "scalper_capture_rate": 0.16785671641791045,
+      "false_positive_rate": 0.07760348583877996,
+      "action_taken": "lowered_verification",
+      "verification_strength": 0.44999999999999996,
+      "max_units_per_identity": 1
+    }
+  ],
+  "90_percent_scale__static__seed0": [
+    {
+      "scalper_capture_rate": 0.0914865671641791,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.12680597014925374,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.2058268656716418,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.010173134328358209,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.009456716417910448,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.0076656716417910446,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.009170149253731344,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.009026865671641791,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.008023880597014926,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.29079402985074626,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    }
+  ],
+  "90_percent_scale__static__seed1": [
+    {
+      "scalper_capture_rate": 0.12164776119402985,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.16448955223880596,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.17516417910447762,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.012179104477611941,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.015044776119402985,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.007880597014925373,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.009170149253731344,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.009385074626865672,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.007880597014925373,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.007307462686567164,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    }
+  ],
+  "90_percent_scale__static__seed2": [
+    {
+      "scalper_capture_rate": 0.30884776119402985,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.2554029850746269,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.10388059701492537,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.1497313432835821,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.010101492537313433,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.15274029850746268,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.10681791044776119,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.10459701492537313,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.11856716417910448,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    },
+    {
+      "scalper_capture_rate": 0.12250746268656716,
+      "false_positive_rate": 0.0,
+      "action_taken": "no_change",
+      "verification_strength": 0.0,
+      "max_units_per_identity": 2
+    }
+  ]
+}

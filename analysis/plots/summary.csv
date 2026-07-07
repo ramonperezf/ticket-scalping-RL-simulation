@@ -1,0 +1,5 @@
+scale,defender_type,mean_capture_last_3_rounds,std_capture_last_3_rounds,num_seeds_oscillating
+40_percent_scale,adaptive,0.3659,0.0395,3
+40_percent_scale,static,0.3648,0.0505,n/a
+90_percent_scale,adaptive,0.1191,0.0373,3
+90_percent_scale,static,0.0753,0.0961,n/a
